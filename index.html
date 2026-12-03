@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RNZ Contracting Inc. — Construction &amp; Cleaning Services</title>
+<meta name="description" content="More than a service — a standard of care. Choose RNZ Contracting for construction and renovation, or RNZ Cleaning Services for commercial and residential cleaning.">
+<meta name="theme-color" content="#0e0d2a">
+<meta property="og:title" content="RNZ Contracting Inc. — Construction &amp; Cleaning Services">
+<meta property="og:description" content="More than a service — a standard of care. Choose the service you need to continue.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo-construction.png">
+<link rel="preload" as="image" href="assets/img/selector-construction.png">
+<link rel="preload" as="image" href="assets/img/selector-cleaning.png">
+<style>
+/* ==========================================================================
+   RNZ — Service Selector landing
+   Built to Figma frame "Service Selector — Landing" (19:38), 1440x1070
+   ========================================================================== */
+:root{
+  --ink:#0e0d2a;
+  --navy:#16153f;
+  --gold:#d8be72;
+  --gold-a:#b49763;
+  --gold-b:#eddd96;
+  --sky:#9cc3ff;
+  --blue:#1f5be6;
+  --sans:'Archivo','Segoe UI',system-ui,-apple-system,sans-serif;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  /* top offset + logo height + 14px padding top and bottom */
+  --topbar-h:calc(clamp(14px,2vw,28px) + clamp(44px,4.6vw,66px) + 28px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ink);color:#fff;
+  font-family:var(--sans);font-variation-settings:'wdth' 100;font-size:16px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:6px}
+
+/* ---------- Split hero ---------- */
+.split{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:min(1000px,max(760px,100vh))}
+.split::after{
+  content:"";position:absolute;top:0;bottom:0;left:50%;width:1px;
+  background:rgba(255,255,255,.25);z-index:3;
+}
+/* scrim behind the centred intro — it crosses both photos */
+.split::before{
+  content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:46%;
+  background:linear-gradient(to bottom,rgba(8,8,24,.72) 0%,rgba(8,8,24,.45) 55%,rgba(8,8,24,0) 100%);
+  pointer-events:none;
+}
+.half{
+  position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;
+  gap:clamp(18px,2vw,28px);
+  padding:calc(var(--topbar-h) + 190px) clamp(24px,5vw,72px) clamp(44px,5.5vw,80px);
+  isolation:isolate;overflow:hidden;
+}
+.half__bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.half::before{content:"";position:absolute;inset:0;z-index:-1;transition:opacity .5s var(--ease)}
+.half--co::before{
+  background:linear-gradient(to bottom,rgba(10,9,30,.80) 0%,rgba(10,9,30,.66) 22%,rgba(14,13,42,.52) 40%,rgba(22,21,63,.88) 74%,rgba(22,21,63,.96) 100%);
+}
+.half--cl::before{
+  background:linear-gradient(180deg,rgba(3,16,45,.80) 0%,rgba(3,16,45,.66) 22%,rgba(4,22,60,.52) 40%,rgba(6,40,103,.88) 74%,rgba(6,40,103,.96) 100%);
+}
+.half:hover .half__bg{transform:scale(1.04)}
+
+.chip{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.06);border:1px solid;border-radius:100px;
+  padding:10px 18px;font-size:.875rem;font-weight:500;
+  letter-spacing:.02em;text-transform:uppercase;color:#fff;
+}
+.chip svg{width:16px;height:16px;flex:none}
+.half--co .chip{border-color:rgba(216,190,114,.7)}
+.half--cl .chip{border-color:rgba(156,195,255,.7)}
+
+.headline{display:flex;flex-direction:column;align-items:flex-start;line-height:1}
+.headline__sans{font-size:clamp(2.1rem,4.2vw,3.75rem);font-weight:600;letter-spacing:-.02em;color:#fff}
+.headline__serif{
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(2rem,4.15vw,4rem);letter-spacing:-.01em;line-height:1.05;
+}
+.half--co .headline__serif{color:var(--gold)}
+.half--cl .headline__serif{color:var(--sky)}
+
+.half__text{
+  font-size:clamp(1rem,1.25vw,1.125rem);line-height:1.5;
+  color:rgba(255,255,255,.82);max-width:520px;
+}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags li{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border-radius:100px;padding:8px 14px;
+  font-size:.875rem;font-weight:500;color:#fff;
+}
+.tags svg{width:14px;height:14px;flex:none}
+.half--co .tags svg{color:var(--gold)}
+.half--cl .tags svg{color:var(--sky)}
+
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+.btn{
+  display:inline-flex;align-items:center;gap:18px;
+  padding:8px 8px 8px 28px;border-radius:100px;
+  font-size:clamp(.95rem,1.2vw,1.0625rem);font-weight:600;white-space:nowrap;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+.btn__ic{display:grid;place-items:center;width:48px;height:48px;border-radius:100px;flex:none;transition:transform .3s var(--ease)}
+.btn__ic svg{width:20px;height:20px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(0,0,0,.35)}
+.btn:hover .btn__ic{transform:translate(3px,-3px)}
+.btn--gold{background:linear-gradient(to right,var(--gold-a),var(--gold-b));color:var(--navy)}
+.btn--gold .btn__ic{background:var(--navy);color:#fff}
+.btn--blue{background:var(--blue);color:#fff}
+.btn--blue .btn__ic{background:#fff;color:var(--blue)}
+.cta__note{font-size:.875rem;color:rgba(255,255,255,.6)}
+
+/* ---------- Top bar ---------- */
+.topbar{
+  position:absolute;z-index:4;left:clamp(14px,2.2vw,32px);right:clamp(14px,2.2vw,32px);top:clamp(14px,2vw,28px);
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:#fff;border-radius:100px;padding:14px 16px 14px 28px;
+  box-shadow:0 16px 40px rgba(0,0,0,.18);
+}
+.topbar__logo img{height:clamp(44px,4.6vw,66px);width:auto}
+.topbar__where{display:inline-flex;align-items:center;gap:10px;font-size:.875rem;font-weight:500;color:rgba(22,21,63,.75)}
+.topbar__where svg{width:16px;height:16px;flex:none;color:var(--navy)}
+.topbar__phone{
+  display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;
+  border-radius:100px;padding:12px 20px;font-size:.9375rem;font-weight:600;white-space:nowrap;
+  transition:.25s var(--ease);
+}
+.topbar__phone svg{width:16px;height:16px;flex:none}
+.topbar__phone:hover{background:#000;transform:translateY(-2px)}
+
+/* ---------- Centre intro ---------- */
+.intro{
+  position:absolute;z-index:3;left:50%;transform:translateX(-50%);
+  top:calc(var(--topbar-h) + 12px);width:min(900px,88vw);
+  display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;
+  pointer-events:none;
+}
+.intro__eyebrow{font-size:.875rem;font-weight:600;letter-spacing:.2em;color:rgba(255,255,255,.88);text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.intro__title{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.9vw,3.5rem);line-height:1.05;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.intro__sub{font-size:clamp(.95rem,1.2vw,1.0625rem);font-weight:600;color:rgba(255,255,255,.82);text-shadow:0 1px 10px rgba(0,0,0,.5)}
+
+/* ---------- Or badge ---------- */
+.orb{
+  position:absolute;z-index:4;left:50%;top:42%;transform:translate(-50%,-50%);
+  display:grid;place-items:center;width:clamp(58px,6vw,84px);height:clamp(58px,6vw,84px);
+  border-radius:100px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.3);
+  font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,2.4vw,2.125rem);color:var(--navy);
+}
+
+/* ---------- Trust strip ---------- */
+.strip{
+  display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  background:var(--ink);padding:26px clamp(24px,5vw,72px);
+}
+.strip__list{display:flex;flex-wrap:wrap;gap:18px}
+.strip__list li{display:inline-flex;align-items:center;gap:10px;font-size:.9375rem;font-weight:500;color:rgba(255,255,255,.85)}
+.strip__list svg{width:18px;height:18px;flex:none;color:var(--gold)}
+.strip__right{display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.strip__mail{display:inline-flex;align-items:center;gap:8px;font-size:.875rem;color:rgba(255,255,255,.75)}
+.strip__mail svg{width:16px;height:16px;flex:none}
+.strip__mail:hover{color:#fff}
+.strip__credit{font-size:.875rem;color:rgba(255,255,255,.5)}
+.strip__credit strong{font-weight:700;color:rgba(255,255,255,.72)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1100px){
+  .intro__title{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+  .half__text{max-width:none}
+}
+@media (max-width:900px){
+  .split{grid-template-columns:1fr;min-height:0}
+  .split::after{display:none}
+  .half{min-height:clamp(520px,72vh,700px);justify-content:flex-end;padding-top:clamp(36px,6vw,56px)}
+  .split::before{display:none}
+  .half--co::before{background:linear-gradient(to bottom,rgba(14,13,42,.78) 0%,rgba(14,13,42,.35) 38%,rgba(22,21,63,.95) 100%)}
+  .half--cl::before{background:linear-gradient(to bottom,rgba(4,22,60,.72) 0%,rgba(4,22,60,.3) 38%,rgba(6,40,103,.95) 100%)}
+  /* intro joins the flow so it can never collide with the panels */
+  .intro{
+    position:static;transform:none;width:100%;order:-1;
+    padding:clamp(118px,19vh,170px) clamp(20px,5vw,40px) clamp(26px,5vw,40px);
+  }
+  .orb{display:none}
+}
+@media (max-width:700px){
+  .topbar{border-radius:22px;padding:14px 16px;flex-wrap:wrap;justify-content:center;gap:12px}
+  .topbar__where{order:3;width:100%;justify-content:center;text-align:center}
+  .strip{flex-direction:column;align-items:flex-start}
+  .cta{gap:14px}
+  .cta__note{width:100%}
+}
+@media (max-width:480px){
+  .btn{padding-left:22px;gap:12px}
+  .btn__ic{width:42px;height:42px}
+  .chip{font-size:.78rem;padding:9px 14px}
+}
+@media (max-width:600px){
+  .strip__mail,.topbar__phone{display:inline-flex;min-height:34px;align-items:center}
+  .strip__list li{min-height:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<main class="split">
+
+  <!-- ================= TOP BAR ================= -->
+  <header class="topbar">
+    <span class="topbar__logo"><img src="assets/img/logo-wide.png" alt="RNZ Contracting Inc." width="170" height="66"></span>
+    <span class="topbar__where">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      399 Ponderosa Dr &nbsp;&middot;&nbsp; Serving residential, commercial &amp; construction clients
+    </span>
+    <a class="topbar__phone" href="tel:+19024485048">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      902-448-5048
+    </a>
+  </header>
+
+  <!-- ================= CENTRE INTRO ================= -->
+  <div class="intro">
+    <p class="intro__eyebrow">WELCOME TO RNZ CONTRACTING INC.</p>
+    <h1 class="intro__title">More than a service &mdash; a standard of care.</h1>
+    <p class="intro__sub">Choose the service you need to continue</p>
+  </div>
+
+  <!-- ================= CONSTRUCTION ================= -->
+  <section class="half half--co">
+    <img class="half__bg" src="assets/img/selector-construction.png" alt="" width="1440" height="1000">
+
+    <p class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18"/><path d="M5 17a7 7 0 0 1 14 0"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/></svg>
+      01 &mdash; Construction &amp; Renovation
+    </p>
+
+    <h2 class="headline">
+      <span class="headline__sans">Build it right.</span>
+      <span class="headline__serif">Renovate with confidence.</span>
+    </h2>
+
+    <p class="half__text">Commercial fit-outs, residential remodels and large construction projects &mdash; planned, built and finished by one accountable team.</p>
+
+    <ul class="tags">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Commercial fit-outs</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kitchens &amp; baths</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>General contracting</li>
+    </ul>
+
+    <div class="cta">
+      <a class="btn btn--gold" href="construction/index.html">Explore Renovation
+        <span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <p class="cta__note">For homes, businesses &amp; large projects</p>
+    </div>
+  </section>
+
+  <!-- ================= CLEANING ================= -->
+  <section class="half half--cl">
+    <img class="half__bg" src="assets/img/selector-cleaning.png" alt="" width="1440" height="1000">
+
+    <p class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 4.6L18.5 9l-4.6 1.9L12 15.5 10.1 11 5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>
+      02 &mdash; Cleaning Services
+    </p>
+
+    <h2 class="headline">
+      <span class="headline__sans">Spotless spaces.</span>
+      <span class="headline__serif">Every single visit.</span>
+    </h2>
+
+    <p class="half__text">Recurring commercial contracts, post-construction clean-ups and detailed residential care &mdash; on schedule, every time.</p>
+
+    <ul class="tags">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Office &amp; commercial</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Post-construction</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Recurring contracts</li>
+    </ul>
+
+    <div class="cta">
+      <a class="btn btn--blue" href="cleaning/index.html">Explore Cleaning
+        <span class="btn__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <p class="cta__note">For offices, facilities &amp; homes</p>
+    </div>
+  </section>
+
+  <span class="orb" aria-hidden="true">or</span>
+
+</main>
+
+<!-- ================= TRUST STRIP ================= -->
+<footer class="strip">
+  <ul class="strip__list">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Licensed &amp; insured</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="4" rx="1"/><path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/><path d="m9 13 2 2 4-4"/></svg>Free on-site estimates</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/></svg>Commercial &amp; residential</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Recurring contracts</li>
+  </ul>
+
+  <div class="strip__right">
+    <a class="strip__mail" href="mailto:Monselh7@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+      Monselh7@gmail.com
+    </a>
+    <p class="strip__credit">Design &amp; Developed by <strong>Premium Web Agency.</strong></p>
+  </div>
+</footer>
+
+</body>
+</html>
